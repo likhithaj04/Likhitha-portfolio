@@ -1,60 +1,57 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Mail, ArrowDown, ArrowUpRight,  Newspaper, Quote } from "lucide-react";
+import atlier from '../src/assets/atlier.png'
+import resqheart from '../src/assets/resQheart.png'
+import likhitha from '../src/assets/likhitha.jpeg'
 
-/* ============================================================
-   THE LIKHITHA TIMES — freelance web-dev portfolio
-   Edit points are marked with // EDIT so Likhitha can find
-   and update her own content quickly.
-   ============================================================ */
-
-// EDIT: swap / add / remove project objects freely. Keep the
-// shape the same and new cards will render automatically.
 const PROJECTS = [
   {
     id: "01",
-    title: "Project One",
-    kicker: "Web Design",
-    blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
-    stack: ["React", "Node", "Stripe"],
-    link: "#",
+    title: "Atlier",
+    kicker: "A demo boutique",
+    blurb: "A demo web design of a boutique with the designs, contacts and a perfect place for your customers to browse",
+    stack: ["React", "Node"],
+    link: "https://atlier-ten.vercel.app/",
     rotate: -3,
+    img:atlier
   },
   {
     id: "02",
-    title: "Project Two",
-    kicker: "E-Commerce",
-    blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
+    title: "Rescue Heart",
+    kicker: "Pet welfare system",
+    blurb: "A pet welfare system whereyou can look for your  fur partner also donate and help thier next meal",
     stack: ["Next.js", "Shopify"],
-    link: "#",
+    link: "https://res-q-heart.vercel.app/",
     rotate: 2,
+    img:resqheart
   },
-  {
-    id: "03",
-    title: "Project Three",
-    kicker: "Brand Site",
-    blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
-    stack: ["Webflow", "GSAP"],
-    link: "#",
-    rotate: -2,
-  },
-  {
-    id: "04",
-    title: "Project Four",
-    kicker: "Web App",
-    blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
-    stack: ["React", "Firebase"],
-    link: "#",
-    rotate: 3,
-  },
+  // {
+  //   id: "03",
+  //   title: "Project Three",
+  //   kicker: "Brand Site",
+  //   blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
+  //   stack: ["Webflow", "GSAP"],
+  //   link: "#",
+  //   rotate: -2,
+  // },
+  // {
+  //   id: "04",
+  //   title: "Project Four",
+  //   kicker: "Web App",
+  //   blurb: "Placeholder blurb — swap in a one-line summary of what you built and the result it drove for the client.",
+  //   stack: ["React", "Firebase"],
+  //   link: "#",
+  //   rotate: 3,
+  // },
 ];
 
 // EDIT: your headline stats.
-const STATS = [
-  { n: "3+", l: "Years Freelancing" },
-  { n: "20+", l: "Projects Shipped" },
-  { n: "10+", l: "Industries Served" },
-  { n: "100%", l: "Handshake Deals Kept" },
-];
+// const STATS = [
+//   { n: "3+", l: "Years Freelancing" },
+//   { n: "20+", l: "Projects Shipped" },
+//   { n: "10+", l: "Industries Served" },
+//   { n: "100%", l: "Handshake Deals Kept" },
+// ];
 
 const NAV = [
   { id: "home", label: "Home", section: "A" },
@@ -718,17 +715,19 @@ export default function LikhithaPortfolio() {
               </div>
               <div>
                 <div className="ltimes-polaroid">
-                  <div className="ltimes-polaroid-face">L</div>
+                  <div className="ltimes-polaroid-face">
+                    <img src={likhitha} style={{height:"250px",width:"300px"}}></img>
+                  </div>
                   <div className="ltimes-polaroid-cap">Likhitha, at the press</div>
                 </div>
                 <div className="ltimes-facts">
                   <h3>By the Numbers</h3>
-                  {STATS.map((s) => (
+                  {/* {STATS.map((s) => (
                     <div className="ltimes-stat-row" key={s.l}>
                       <span>{s.l}</span>
                       <b>{s.n}</b>
                     </div>
-                  ))}
+                  ))} */}
                 </div>
               </div>
             </div>
@@ -756,6 +755,7 @@ export default function LikhithaPortfolio() {
                     <span>No. {p.id}</span>
                     <span>{p.kicker}</span>
                   </div>
+                  <img src={p.img} style={{height:"250px",width:"600px"}}></img>
                   <h3>{p.title}</h3>
                   <p>{p.blurb}</p>
                   <div className="ltimes-tags">
