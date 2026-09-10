@@ -1,11 +1,11 @@
 import './App.css'
-import LikhithaPortfolio from './LikhithaPortfolio'
+import Portfolio from './components/Portfolio'
 
 function App() {
 
   return (
     <>
-      <LikhithaPortfolio/>
+      <Portfolio/>
     </>
   )
 }
